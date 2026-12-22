@@ -1,12 +1,13 @@
 {
-  "version": "2.3.5",
-  "releasedAt": "2026-12-22T18:25:46Z",
-  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.5/GeekSquad-Toolkit-v2.3.5.zip",
-  "sha256": "6B266E2D7B3AC6567688D0D48E401EAA05D378F6749EB834F757E13B35241CD5",
+  "version": "2.3.6",
+  "releasedAt": "2026-12-22T18:56:45Z",
+  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.6/GeekSquad-Toolkit-v2.3.6.zip",
+  "sha256": "17CD1AB27AFEB1B300CCD764CA8B913D86C953E5630D0F60F8F2639BE1099A8C",
   "changelog": [
-    "More accurate progress bars: the current-tool bar reads real percentages from tool output, only moves forward unless a new phase starts, and uses a smooth time-based estimate when no percentage is available",
-    "Progress status now shows percentage, elapsed time and a smoothed remaining-time estimate, e.g. '42%  |  Elapsed 01:15  |  ~01:44 remaining'",
-    "Updater, Analyze Report, Security Health Repair, Remote Access Remediation, Reset Windows Update Cache and One-Click Tune-Up show elapsed and remaining time; Security Health Repair no longer loops 5%-95% and uses real DISM/SFC percentages",
-    "Includes v2.3.4: visible mentions of the hosting service replaced with neutral wording ('online update server', 'report queue', 'access token')"
+    "New tool at the top of Backup & Restore: Data Backup (Source/Destination) - SOURCE / DESTINATION explorer that backs up client data (read-only on the source, nothing deleted) and writes a summary and client PDF report",
+    "Source drive drop-down shows each drive's label and used/free/total space, with Browse folder and All drives options; the selected drive lists every top-level folder and file, including hidden ProgramData, with check boxes",
+    "<Source>:\\Users and <Source>:\\ProgramData are checked by default",
+    "OneDrive check box: when OneDrive is found and the PC can connect, online-only OneDrive files are downloaded while copying; offline, the backup continues and reports it",
+    "Transfer progress shows percentage, elapsed time and a smoothed remaining-time estimate; the Geek Squad tool drive (MRI / MRI_BDE) is never the default source and cannot be the destination"
   ]
 }
