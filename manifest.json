@@ -1,0 +1,13 @@
+{
+  "version": "2.3.0",
+  "releasedAt": "2026-12-22T16:45:14Z",
+  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.0/GeekSquad-Toolkit-v2.3.0.zip",
+  "sha256": "842A21A822EA18EDFC857F5AED1B95A47417A423C00CB2AE59767AE15EA3EC64",
+  "changelog": [
+    "Automatic background GitHub update check on Toolkit startup (6s timeout for offline PCs)",
+    "Header Check for Updates button and Scripts/GS-GitHub-Updater.ps1 with live progress bar and SHA-256 verification",
+    "Preserves Scripts/Imported, Add-New-Scripts-Here, and config/ across updates",
+    "Header Analyze Report (Grok) button and Scripts/GS-Report-Submit.ps1 for automated local report PDF analysis",
+    "Pre-upload user path and SID scrubbing, Desktop PDF verification, and automatic GitHub branch/PR cleanup"
+  ]
+}
