@@ -1,8 +1,8 @@
 {
   "version": "2.3.0",
-  "releasedAt": "2026-12-22T16:45:14Z",
+  "releasedAt": "2026-12-22T16:49:51Z",
   "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.0/GeekSquad-Toolkit-v2.3.0.zip",
-  "sha256": "842A21A822EA18EDFC857F5AED1B95A47417A423C00CB2AE59767AE15EA3EC64",
+  "sha256": "4AA80E5969BF2FB18AC518D2B071BFA1B8558A7AECDAFB35122995625C889EBA",
   "changelog": [
     "Automatic background GitHub update check on Toolkit startup (6s timeout for offline PCs)",
     "Header Check for Updates button and Scripts/GS-GitHub-Updater.ps1 with live progress bar and SHA-256 verification",
