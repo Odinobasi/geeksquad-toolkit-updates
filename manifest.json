@@ -1,12 +1,11 @@
 {
-  "version": "2.3.1",
-  "releasedAt": "2026-12-22T17:13:53Z",
-  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.1/GeekSquad-Toolkit-v2.3.1.zip",
-  "sha256": "707CFECE691D672C7478A02612F16EDF00F3CB9AD652F91A409E7057BEEEF5A5",
+  "version": "2.3.2",
+  "releasedAt": "2026-12-22T17:31:03Z",
+  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.2/GeekSquad-Toolkit-v2.3.2.zip",
+  "sha256": "36A7A2F9A7809BA5DF692DE7CC73AE1C6206B84D036F2D7F79E10AEC86F83FD3",
   "changelog": [
-    "Automatic post-script Grok report analysis: detects newly generated reports when any tool finishes and automatically produces a verified client PDF on the Desktop",
-    "Header Auto-Analyze toggle (ON by default) and non-interactive report submission with live progress bar",
-    "Single-file .html and .txt report staging support alongside full report folders and zips",
-    "Includes all v2.3.0 GitHub updater and Desktop-verified GitHub cleanup features"
+    "Menu and UI labels now say 'Analyze Report' / 'Automated Report Analyzer'",
+    "No change to report analysis: GitHub report queue upload, Desktop PDF verification, automatic GitHub cleanup and the Auto-Analyze toggle work as before",
+    "Includes all v2.3.1 automatic post-script report analysis features"
   ]
 }
