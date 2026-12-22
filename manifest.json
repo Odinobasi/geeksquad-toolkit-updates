@@ -1,11 +1,11 @@
 {
-  "version": "2.3.3",
-  "releasedAt": "2026-12-22T18:16:03Z",
-  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.3/GeekSquad-Toolkit-v2.3.3.zip",
-  "sha256": "14EC4023613D390C82DCD89263E713C699B2CC11FE9AF29BE49FB6BB9B03A6D8",
+  "version": "2.3.4",
+  "releasedAt": "2026-12-22T18:21:48Z",
+  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.4/GeekSquad-Toolkit-v2.3.4.zip",
+  "sha256": "8EB3E622DF59039F21A014F233F5968EA7A121CE2C4C8BF21E43312106C319FD",
   "changelog": [
-    "CRITICAL FIX (Remote_Access_Remediation.ps1): blocked Windows core binaries (including svchost.exe, mstsc.exe, QuickAssist.exe) from online LOLRMM matching and added strict Windows OS path, Microsoft publisher, and core service/process/task protections so Windows components can never be flagged, disabled, or quarantined",
-    "Hardened GS_Remote_Access_Cleanup.ps1 and Remove-McAfee-And-RemoteAccess.ps1 with Windows OS service/task/path protections, tighter wildcards, fixed ProgramFiles(x86) paths, TLS 1.2 for MCPR downloads, and live progress",
-    "Fixed bugs across GS_Browser_Crash_Diagnostics.ps1, GS_Win11_Feature_Upgrade_Repair.cmd, Reset_Windows_Update_Cache_v2.ps1, Client_Startup_Optimizer_V2.ps1, and GS_SecurityHealth_Repair.ps1"
+    "Removed visible mentions of the hosting service from the Toolkit UI, tooltips, catalog descriptions, log notices, updater and Analyze Report messages, prompts, README and CHANGES; labels now use neutral wording such as 'online update server', 'report queue' and 'access token'",
+    "No functional change: automatic updates on launch, Check for Updates, Analyze Report and Auto-Analyze work exactly as before",
+    "Includes all v2.3.3 remote access Windows-protection fixes and script audit fixes"
   ]
 }
