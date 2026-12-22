@@ -1,13 +1,12 @@
 {
   "version": "2.3.1",
-  "releasedAt": "2026-12-22T17:13:30Z",
+  "releasedAt": "2026-12-22T17:13:53Z",
   "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.1/GeekSquad-Toolkit-v2.3.1.zip",
-  "sha256": "A47F6CBF642C16323A31F542F31A022D69CE943D18D30AC73F376321F280C6D4",
+  "sha256": "707CFECE691D672C7478A02612F16EDF00F3CB9AD652F91A409E7057BEEEF5A5",
   "changelog": [
-    "New header Auto-Analyze checkbox (on by default): after a tool finishes and wrote a new report, it is sent to Grok automatically",
-    "The verified client PDF is saved to the Desktop, then the upload is removed from GitHub",
-    "Finished Grok PDFs, toolkit logs, Backup, config and Scripts are ignored; the updater and analyzer never trigger analysis",
-    "If no GitHub token is saved yet, a one-line notice is logged instead of an error",
-    "GS-Report-Submit.ps1: new -NonInteractive switch and support for single .html/.txt/.csv/.json report files"
+    "Automatic post-script Grok report analysis: detects newly generated reports when any tool finishes and automatically produces a verified client PDF on the Desktop",
+    "Header Auto-Analyze toggle (ON by default) and non-interactive report submission with live progress bar",
+    "Single-file .html and .txt report staging support alongside full report folders and zips",
+    "Includes all v2.3.0 GitHub updater and Desktop-verified GitHub cleanup features"
   ]
 }
