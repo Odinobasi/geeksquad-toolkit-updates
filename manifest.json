@@ -1,13 +1,13 @@
 {
-  "version": "2.3.0",
-  "releasedAt": "2026-12-22T16:49:51Z",
-  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.0/GeekSquad-Toolkit-v2.3.0.zip",
-  "sha256": "4AA80E5969BF2FB18AC518D2B071BFA1B8558A7AECDAFB35122995625C889EBA",
+  "version": "2.3.1",
+  "releasedAt": "2026-12-22T17:13:30Z",
+  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.1/GeekSquad-Toolkit-v2.3.1.zip",
+  "sha256": "A47F6CBF642C16323A31F542F31A022D69CE943D18D30AC73F376321F280C6D4",
   "changelog": [
-    "Automatic background GitHub update check on Toolkit startup (6s timeout for offline PCs)",
-    "Header Check for Updates button and Scripts/GS-GitHub-Updater.ps1 with live progress bar and SHA-256 verification",
-    "Preserves Scripts/Imported, Add-New-Scripts-Here, and config/ across updates",
-    "Header Analyze Report (Grok) button and Scripts/GS-Report-Submit.ps1 for automated local report PDF analysis",
-    "Pre-upload user path and SID scrubbing, Desktop PDF verification, and automatic GitHub branch/PR cleanup"
+    "New header Auto-Analyze checkbox (on by default): after a tool finishes and wrote a new report, it is sent to Grok automatically",
+    "The verified client PDF is saved to the Desktop, then the upload is removed from GitHub",
+    "Finished Grok PDFs, toolkit logs, Backup, config and Scripts are ignored; the updater and analyzer never trigger analysis",
+    "If no GitHub token is saved yet, a one-line notice is logged instead of an error",
+    "GS-Report-Submit.ps1: new -NonInteractive switch and support for single .html/.txt/.csv/.json report files"
   ]
 }
