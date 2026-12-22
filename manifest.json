@@ -1,13 +1,11 @@
 {
-  "version": "2.3.6",
-  "releasedAt": "2026-12-22T18:56:45Z",
-  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.6/GeekSquad-Toolkit-v2.3.6.zip",
-  "sha256": "17CD1AB27AFEB1B300CCD764CA8B913D86C953E5630D0F60F8F2639BE1099A8C",
+  "version": "2.3.7",
+  "releasedAt": "2026-12-22T19:09:18Z",
+  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.7/GeekSquad-Toolkit-v2.3.7.zip",
+  "sha256": "E39A1F653810178E4ED77D329E0307A324149B5DF720354C4CC5AF3EAD297038",
   "changelog": [
-    "New tool at the top of Backup & Restore: Data Backup (Source/Destination) - SOURCE / DESTINATION explorer that backs up client data (read-only on the source, nothing deleted) and writes a summary and client PDF report",
-    "Source drive drop-down shows each drive's label and used/free/total space, with Browse folder and All drives options; the selected drive lists every top-level folder and file, including hidden ProgramData, with check boxes",
-    "<Source>:\\Users and <Source>:\\ProgramData are checked by default",
-    "OneDrive check box: when OneDrive is found and the PC can connect, online-only OneDrive files are downloaded while copying; offline, the backup continues and reports it",
-    "Transfer progress shows percentage, elapsed time and a smoothed remaining-time estimate; the Geek Squad tool drive (MRI / MRI_BDE) is never the default source and cannot be the destination"
+    "After an update is installed, the Toolkit closes and reopens itself automatically with the new version",
+    "Works from the startup update prompt, the header Check for Updates button, and Quick Start Check for Toolkit Updates; only one new window opens",
+    "Already up to date, version check only, canceled, or failed updates: nothing is reopened and the Toolkit stays open as before"
   ]
 }
