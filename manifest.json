@@ -1,11 +1,11 @@
 {
-  "version": "2.3.2",
-  "releasedAt": "2026-12-22T17:31:03Z",
-  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.2/GeekSquad-Toolkit-v2.3.2.zip",
-  "sha256": "36A7A2F9A7809BA5DF692DE7CC73AE1C6206B84D036F2D7F79E10AEC86F83FD3",
+  "version": "2.3.3",
+  "releasedAt": "2026-12-22T18:16:03Z",
+  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.3/GeekSquad-Toolkit-v2.3.3.zip",
+  "sha256": "14EC4023613D390C82DCD89263E713C699B2CC11FE9AF29BE49FB6BB9B03A6D8",
   "changelog": [
-    "Menu and UI labels now say 'Analyze Report' / 'Automated Report Analyzer'",
-    "No change to report analysis: GitHub report queue upload, Desktop PDF verification, automatic GitHub cleanup and the Auto-Analyze toggle work as before",
-    "Includes all v2.3.1 automatic post-script report analysis features"
+    "CRITICAL FIX (Remote_Access_Remediation.ps1): blocked Windows core binaries (including svchost.exe, mstsc.exe, QuickAssist.exe) from online LOLRMM matching and added strict Windows OS path, Microsoft publisher, and core service/process/task protections so Windows components can never be flagged, disabled, or quarantined",
+    "Hardened GS_Remote_Access_Cleanup.ps1 and Remove-McAfee-And-RemoteAccess.ps1 with Windows OS service/task/path protections, tighter wildcards, fixed ProgramFiles(x86) paths, TLS 1.2 for MCPR downloads, and live progress",
+    "Fixed bugs across GS_Browser_Crash_Diagnostics.ps1, GS_Win11_Feature_Upgrade_Repair.cmd, Reset_Windows_Update_Cache_v2.ps1, Client_Startup_Optimizer_V2.ps1, and GS_SecurityHealth_Repair.ps1"
   ]
 }
