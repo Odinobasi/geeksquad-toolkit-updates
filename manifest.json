@@ -1,11 +1,12 @@
 {
-  "version": "2.3.4",
-  "releasedAt": "2026-12-22T18:21:48Z",
-  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.4/GeekSquad-Toolkit-v2.3.4.zip",
-  "sha256": "8EB3E622DF59039F21A014F233F5968EA7A121CE2C4C8BF21E43312106C319FD",
+  "version": "2.3.5",
+  "releasedAt": "2026-12-22T18:25:46Z",
+  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.5/GeekSquad-Toolkit-v2.3.5.zip",
+  "sha256": "6B266E2D7B3AC6567688D0D48E401EAA05D378F6749EB834F757E13B35241CD5",
   "changelog": [
-    "Removed visible mentions of the hosting service from the Toolkit UI, tooltips, catalog descriptions, log notices, updater and Analyze Report messages, prompts, README and CHANGES; labels now use neutral wording such as 'online update server', 'report queue' and 'access token'",
-    "No functional change: automatic updates on launch, Check for Updates, Analyze Report and Auto-Analyze work exactly as before",
-    "Includes all v2.3.3 remote access Windows-protection fixes and script audit fixes"
+    "More accurate progress bars: the current-tool bar reads real percentages from tool output, only moves forward unless a new phase starts, and uses a smooth time-based estimate when no percentage is available",
+    "Progress status now shows percentage, elapsed time and a smoothed remaining-time estimate, e.g. '42%  |  Elapsed 01:15  |  ~01:44 remaining'",
+    "Updater, Analyze Report, Security Health Repair, Remote Access Remediation, Reset Windows Update Cache and One-Click Tune-Up show elapsed and remaining time; Security Health Repair no longer loops 5%-95% and uses real DISM/SFC percentages",
+    "Includes v2.3.4: visible mentions of the hosting service replaced with neutral wording ('online update server', 'report queue', 'access token')"
   ]
 }
