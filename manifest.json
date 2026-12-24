@@ -1,14 +1,13 @@
 {
-  "version": "2.3.10",
-  "releasedAt": "2026-12-24T17:50:37Z",
-  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.10/GeekSquad-Toolkit-v2.3.10.zip",
-  "sha256": "888A22B1FFC8226CFE295A87E6493B627C6547D1A5C1B3E67EEF89D55C8E0BC0",
+  "version": "2.3.11",
+  "releasedAt": "2026-12-24T19:21:30Z",
+  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.11/GeekSquad-Toolkit-v2.3.11.zip",
+  "sha256": "B90C8040C3D69097402BA2CCBC229C0793CF54D46127C2831D690E1868A1A82A",
   "changelog": [
-    "The Workstation Prep tool included in the Toolkit now has every improvement from the standalone Workstation Prep v1.1.2",
-    "Workstation Prep shows the official Geek Squad oval logo in the upper left, which is also used as the window icon",
-    "Workstation Prep: the taskbar left-alignment fix, AC power settings (screen off after 10 minutes, sleep and hibernate Never) with screen brightness at 100 percent, and the WinGet and BitLocker improvements",
-    "Workstation Prep closes itself automatically once Chris Titus WinUtil opens, and its window fits the display work area",
-    "The Workstation Prep copy in the Toolkit is kept up to date by the Toolkit updater and has no separate update button",
-    "Includes the v2.3.9 display auto-fit for the Toolkit window and all tool windows"
+    "Data Backup (Source/Destination) no longer stops with a startup error on drives larger than about 2 GB",
+    "The Data Backup source drive list calculates used space with 64-bit numbers, so drives of any size are listed correctly",
+    "The Data Backup drive usage bars and destination free-space bar display correctly for large drives and large selections",
+    "WinUtil status text says 'Checking for a newer WinUtil release' and 'latest online release'",
+    "Includes all improvements from v2.3.10"
   ]
 }
