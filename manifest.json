@@ -1,13 +1,14 @@
 {
-  "version": "2.3.9",
-  "releasedAt": "2026-12-24T17:48:25Z",
-  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.9/GeekSquad-Toolkit-v2.3.9.zip",
-  "sha256": "8E60C912C2CEDB9E85005C92C3503BA8CF6F89BDA84B3D3649F9C1D2CF34FA46",
+  "version": "2.3.10",
+  "releasedAt": "2026-12-24T17:50:37Z",
+  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.10/GeekSquad-Toolkit-v2.3.10.zip",
+  "sha256": "888A22B1FFC8226CFE295A87E6493B627C6547D1A5C1B3E67EEF89D55C8E0BC0",
   "changelog": [
-    "The Toolkit window and the tool windows now size and position themselves to fit the usable screen area, taking Windows display scaling into account, so the title bar is never cut off the top edge on small or high-DPI screens",
-    "Minimum window sizes are lowered automatically when the screen is smaller, and each window is checked again when it opens so it always stays inside the screen",
-    "Workstation Prep: the left column scrolls when the screen is short; Toolkit main window: the log area shrinks on short screens so the bottom buttons stay visible",
-    "Updated windows: Toolkit main window, Workstation Prep, Data Backup, Browser Backup and Restore, Client Startup Optimizer, Remote Access Cleanup, BitLocker Recovery Key Retrieval and the BitLocker Unlock Tool",
-    "Screen brightness is set to 100 percent by Workstation Prep, One-Click Tune-Up and Set Hibernate Instead Of Sleep; computers without a brightness controller are skipped quietly with no warning"
+    "The Workstation Prep tool included in the Toolkit now has every improvement from the standalone Workstation Prep v1.1.2",
+    "Workstation Prep shows the official Geek Squad oval logo in the upper left, which is also used as the window icon",
+    "Workstation Prep: the taskbar left-alignment fix, AC power settings (screen off after 10 minutes, sleep and hibernate Never) with screen brightness at 100 percent, and the WinGet and BitLocker improvements",
+    "Workstation Prep closes itself automatically once Chris Titus WinUtil opens, and its window fits the display work area",
+    "The Workstation Prep copy in the Toolkit is kept up to date by the Toolkit updater and has no separate update button",
+    "Includes the v2.3.9 display auto-fit for the Toolkit window and all tool windows"
   ]
 }
