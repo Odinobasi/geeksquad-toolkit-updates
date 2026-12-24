@@ -1,11 +1,12 @@
 {
-  "version": "2.3.7",
-  "releasedAt": "2026-12-22T19:09:18Z",
-  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.7/GeekSquad-Toolkit-v2.3.7.zip",
-  "sha256": "E39A1F653810178E4ED77D329E0307A324149B5DF720354C4CC5AF3EAD297038",
+  "version": "2.3.8",
+  "releasedAt": "2026-12-24T17:23:35Z",
+  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.8/GeekSquad-Toolkit-v2.3.8.zip",
+  "sha256": "73575E54B280CB82F0071CF01A62E27C6E3E20AA423E31E1CA2B4695A5E6E28F",
   "changelog": [
-    "After an update is installed, the Toolkit closes and reopens itself automatically with the new version",
-    "Works from the startup update prompt, the header Check for Updates button, and Quick Start Check for Toolkit Updates; only one new window opens",
-    "Already up to date, version check only, canceled, or failed updates: nothing is reopened and the Toolkit stays open as before"
+    "When a newer version is found at launch, the Toolkit now installs it automatically without asking for confirmation",
+    "The header Check for Updates button and Quick Start Check for Toolkit Updates also install a newer version automatically, with no Yes/No question",
+    "After the update is installed, the Toolkit closes and reopens itself automatically with the new version",
+    "Check version only still only reports whether an update is available; already up to date, offline, or failed updates leave the Toolkit open"
   ]
 }
