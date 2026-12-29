@@ -1,0 +1,12 @@
+{
+  "version": "1.3.1",
+  "releasedAt": "2026-12-29T13:19:48Z",
+  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/data-backup-v1.3.1/GeekSquad-Data-Backup-v1.3.1.zip",
+  "sha256": "43E81BFEA82AB3EA16A1C43E2165D24014E9936913D390FE2E9084056A64CCE4",
+  "changelog": [
+    "Data Backup now updates itself automatically on launch and reopens the updated version",
+    "The program runs from plain script files in the Files folder",
+    "The window fits itself to the screen's usable area",
+    "Includes the drive-size overflow fix for large drives"
+  ]
+}
