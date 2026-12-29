@@ -1,12 +1,12 @@
 {
-  "version": "2.3.16",
-  "releasedAt": "2026-12-29T15:48:56Z",
-  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.16/GeekSquad-Toolkit-v2.3.16.zip",
-  "sha256": "DAD804B54EF98D6FFB950DC676AF3945336E915B93F92D6D6CA9B6756A366EAD",
+  "version": "2.3.17",
+  "releasedAt": "2026-12-29T15:53:08Z",
+  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.17/GeekSquad-Toolkit-v2.3.17.zip",
+  "sha256": "D6424212D3853B2FC5285931FAB345E943205D08FC638451BBCA327DEF7C08C9",
   "changelog": [
-    "Restore Point, Cleanup and Shutdown now removes the folders the Toolkit's own tools create in ProgramData before shutdown",
-    "Only an exact list of Toolkit folders is removed; the MRI Geek Squad folders, antivirus folders and unrelated folders are left alone",
-    "Leftover one-time Toolkit scheduled tasks and the temporary sensor service are removed first; a folder in use is skipped and logged",
-    "Includes all improvements from v2.3.15"
+    "Restore Point, Cleanup and Shutdown now also removes ProgramData\\GeekSquad (no space), the Toolkit's own folder, when it is completely empty after cleanup",
+    "If ProgramData\\GeekSquad still contains other files it is kept and logged",
+    "ProgramData\\Geek Squad (with a space), the MRI folder, is never touched",
+    "Includes all improvements from v2.3.16"
   ]
 }
