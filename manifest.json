@@ -1,14 +1,14 @@
 {
-  "version": "2.3.14",
-  "releasedAt": "2026-12-29T14:06:06Z",
-  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.14/GeekSquad-Toolkit-v2.3.14.zip",
-  "sha256": "05D0282EA4685E99D571D882205478359D24CD1DFB2F3C6F74EA6117E71BEFF3",
+  "version": "2.3.15",
+  "releasedAt": "2026-12-29T15:37:53Z",
+  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.15/GeekSquad-Toolkit-v2.3.15.zip",
+  "sha256": "7B707FC571CF9733EBF9F950DEC6EB9A049DD461FC7AA58D8FB29264B1506170",
   "changelog": [
-    "New Crash / BSOD Analyzer and Problem Devices & Drivers Report",
-    "New Disk Check & Memory Test Scheduler",
-    "New repair tools for network, Microsoft Store, print spooler, Windows Search, icon cache and time sync",
-    "Portable Sysinternals tools, CrystalDiskInfo, WizTree and HWiNFO, downloaded on first use",
-    "Battery Health Report now shows wear and cycle count and handles PCs without a battery",
-    "Includes all improvements from v2.3.13"
+    "New Geek Squad Client Report (latest MRI results): a one or two page client PDF from the latest diagnostic and malware scan results",
+    "Client Report and Analyze Report save their PDF to the signed-in user's Desktop",
+    "HWiNFO and the other portable tools start more reliably and explain any failure",
+    "Duplicate imported tools, such as an older Data Backup, are removed from the menu",
+    "Remote Access Remediation (interactive) was removed from the menu",
+    "Includes all improvements from v2.3.14"
   ]
 }
