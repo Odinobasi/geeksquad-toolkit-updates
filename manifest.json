@@ -1,14 +1,14 @@
 {
-  "version": "2.3.12",
-  "releasedAt": "2026-12-29T12:41:23Z",
-  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.12/GeekSquad-Toolkit-v2.3.12.zip",
-  "sha256": "43C6CD700FFA0131FB743B606A1DBE5C559B523AD9F4DBB540AD0740D0B2D830",
+  "version": "2.3.13",
+  "releasedAt": "2026-12-29T13:10:53Z",
+  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.13/GeekSquad-Toolkit-v2.3.13.zip",
+  "sha256": "26AE873304FB4F94536F84E64DACA763B1C166C50E0EFF7BE013F13CDA404EFB",
   "changelog": [
-    "The SYSTEM panel now shows live CPU, GPU and motherboard temperatures in Celsius and Fahrenheit",
-    "Temperatures refresh about every 2.5 seconds and are colored normal, warm or hot",
-    "Sensors load in the background with a 'Reading sensors...' progress indicator",
-    "The bundled sensor driver runs only while the Toolkit is open and is removed when it closes",
-    "If the sensor driver cannot load, the NVIDIA driver reading and ACPI thermal zone are used where available, otherwise N/A",
-    "Includes all improvements from v2.3.11"
+    "The temperature reader now loads its sensor library from plain files on disk and no longer compiles code at run time",
+    "Encoded PowerShell helper steps now run from plain, readable script files",
+    "WinUtil and the Toolkit logos are stored as plain files, and Workstation Prep downloads WinUtil to a file before opening it",
+    "Every script now has a header naming the tool and its purpose",
+    "Client Startup Optimizer V2 no longer stops the audit with a 'CimClass' property error",
+    "Includes all improvements from v2.3.12"
   ]
 }
