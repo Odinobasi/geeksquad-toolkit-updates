@@ -1,13 +1,14 @@
 {
-  "version": "2.3.11",
-  "releasedAt": "2026-12-24T19:21:30Z",
-  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.11/GeekSquad-Toolkit-v2.3.11.zip",
-  "sha256": "B90C8040C3D69097402BA2CCBC229C0793CF54D46127C2831D690E1868A1A82A",
+  "version": "2.3.12",
+  "releasedAt": "2026-12-29T12:41:23Z",
+  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.12/GeekSquad-Toolkit-v2.3.12.zip",
+  "sha256": "43C6CD700FFA0131FB743B606A1DBE5C559B523AD9F4DBB540AD0740D0B2D830",
   "changelog": [
-    "Data Backup (Source/Destination) no longer stops with a startup error on drives larger than about 2 GB",
-    "The Data Backup source drive list calculates used space with 64-bit numbers, so drives of any size are listed correctly",
-    "The Data Backup drive usage bars and destination free-space bar display correctly for large drives and large selections",
-    "WinUtil status text says 'Checking for a newer WinUtil release' and 'latest online release'",
-    "Includes all improvements from v2.3.10"
+    "The SYSTEM panel now shows live CPU, GPU and motherboard temperatures in Celsius and Fahrenheit",
+    "Temperatures refresh about every 2.5 seconds and are colored normal, warm or hot",
+    "Sensors load in the background with a 'Reading sensors...' progress indicator",
+    "The bundled sensor driver runs only while the Toolkit is open and is removed when it closes",
+    "If the sensor driver cannot load, the NVIDIA driver reading and ACPI thermal zone are used where available, otherwise N/A",
+    "Includes all improvements from v2.3.11"
   ]
 }
