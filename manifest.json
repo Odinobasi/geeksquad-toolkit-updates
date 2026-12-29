@@ -1,14 +1,12 @@
 {
-  "version": "2.3.15",
-  "releasedAt": "2026-12-29T15:37:53Z",
-  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.15/GeekSquad-Toolkit-v2.3.15.zip",
-  "sha256": "7B707FC571CF9733EBF9F950DEC6EB9A049DD461FC7AA58D8FB29264B1506170",
+  "version": "2.3.16",
+  "releasedAt": "2026-12-29T15:48:56Z",
+  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.16/GeekSquad-Toolkit-v2.3.16.zip",
+  "sha256": "DAD804B54EF98D6FFB950DC676AF3945336E915B93F92D6D6CA9B6756A366EAD",
   "changelog": [
-    "New Geek Squad Client Report (latest MRI results): a one or two page client PDF from the latest diagnostic and malware scan results",
-    "Client Report and Analyze Report save their PDF to the signed-in user's Desktop",
-    "HWiNFO and the other portable tools start more reliably and explain any failure",
-    "Duplicate imported tools, such as an older Data Backup, are removed from the menu",
-    "Remote Access Remediation (interactive) was removed from the menu",
-    "Includes all improvements from v2.3.14"
+    "Restore Point, Cleanup and Shutdown now removes the folders the Toolkit's own tools create in ProgramData before shutdown",
+    "Only an exact list of Toolkit folders is removed; the MRI Geek Squad folders, antivirus folders and unrelated folders are left alone",
+    "Leftover one-time Toolkit scheduled tasks and the temporary sensor service are removed first; a folder in use is skipped and logged",
+    "Includes all improvements from v2.3.15"
   ]
 }
