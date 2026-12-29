@@ -1,14 +1,14 @@
 {
-  "version": "2.3.13",
-  "releasedAt": "2026-12-29T13:10:53Z",
-  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.13/GeekSquad-Toolkit-v2.3.13.zip",
-  "sha256": "26AE873304FB4F94536F84E64DACA763B1C166C50E0EFF7BE013F13CDA404EFB",
+  "version": "2.3.14",
+  "releasedAt": "2026-12-29T14:06:06Z",
+  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.14/GeekSquad-Toolkit-v2.3.14.zip",
+  "sha256": "05D0282EA4685E99D571D882205478359D24CD1DFB2F3C6F74EA6117E71BEFF3",
   "changelog": [
-    "The temperature reader now loads its sensor library from plain files on disk and no longer compiles code at run time",
-    "Encoded PowerShell helper steps now run from plain, readable script files",
-    "WinUtil and the Toolkit logos are stored as plain files, and Workstation Prep downloads WinUtil to a file before opening it",
-    "Every script now has a header naming the tool and its purpose",
-    "Client Startup Optimizer V2 no longer stops the audit with a 'CimClass' property error",
-    "Includes all improvements from v2.3.12"
+    "New Crash / BSOD Analyzer and Problem Devices & Drivers Report",
+    "New Disk Check & Memory Test Scheduler",
+    "New repair tools for network, Microsoft Store, print spooler, Windows Search, icon cache and time sync",
+    "Portable Sysinternals tools, CrystalDiskInfo, WizTree and HWiNFO, downloaded on first use",
+    "Battery Health Report now shows wear and cycle count and handles PCs without a battery",
+    "Includes all improvements from v2.3.13"
   ]
 }
