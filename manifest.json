@@ -1,11 +1,11 @@
 {
-  "version": "2.3.18",
-  "releasedAt": "2026-12-31T17:11:37Z",
-  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.18/GeekSquad-Toolkit-v2.3.18.zip",
-  "sha256": "6C6A8A5FDE1F359466F5CAD37D8C2A599CF1ABD3560FB00A348DA92BB736A0E8",
+  "version": "2.3.19",
+  "releasedAt": "2026-12-31T17:34:21Z",
+  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.19/GeekSquad-Toolkit-v2.3.19.zip",
+  "sha256": "676843D7D4EB3ED09FC454BECD36DA1B6E746275FFA4527B1AE2D59162DD9128",
   "changelog": [
-    "Data Backup: OneDrive size estimate, progress display, copy reliability, run log and files-not-copied list",
-    "Data Backup has its own Check for Updates button and checks the Toolkit update feed on launch",
-    "Includes all improvements from v2.3.17"
+    "Added Android Adware Scanner under Security & Remote Access: downloaded from the online update server on first use, saved in the Toolkit folder and opened with --launched-from-toolkit",
+    "Added Android Adware Scanner Guide (PDF), which downloads the guide on first use and opens it in the default PDF viewer",
+    "Includes all improvements from v2.3.18"
   ]
 }
