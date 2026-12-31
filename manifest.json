@@ -1,10 +1,12 @@
 {
-  "version": "2.3.28",
-  "releasedAt": "2026-12-31T20:20:50Z",
-  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.28/GeekSquad-Toolkit-v2.3.28.zip",
-  "sha256": "7FFE15DCC63B8FCA773F45AD1ECB5C4158F7BF4884FA8276E4B459ED0B3ABF56",
+  "version": "2.3.29",
+  "releasedAt": "2026-12-31T20:27:54Z",
+  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.29/GeekSquad-Toolkit-v2.3.29.zip",
+  "sha256": "B5F71A4D9BA33B8155BDAB2DE30A94BDE65DC935D32447BCD7B07823210B1B82",
   "changelog": [
-    "The Toolkit manages updates for the Android Adware Scanner when it opens it",
-    "Includes all improvements from v2.3.27"
+    "Includes Data Backup 1.3.7",
+    "Messages use Geek Squad themed dialogs with the Geek Squad logo",
+    "Folder pickers show the Geek Squad logo and an orange title bar on Windows 11",
+    "Includes all improvements from v2.3.28"
   ]
 }
