@@ -1,12 +1,15 @@
 {
-  "version": "1.3.1",
-  "releasedAt": "2026-12-29T13:19:48Z",
-  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/data-backup-v1.3.1/GeekSquad-Data-Backup-v1.3.1.zip",
-  "sha256": "43E81BFEA82AB3EA16A1C43E2165D24014E9936913D390FE2E9084056A64CCE4",
+  "version": "1.3.2",
+  "releasedAt": "2026-12-31T17:11:37Z",
+  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/data-backup-v1.3.2/GeekSquad-Data-Backup-v1.3.2.zip",
+  "sha256": "F37A26DA969D4A79220DA37E11A1D825D2EAC7171B37507A5B6BA47ED4CAB0CF",
   "changelog": [
-    "Data Backup now updates itself automatically on launch and reopens the updated version",
-    "The program runs from plain script files in the Files folder",
-    "The window fits itself to the screen's usable area",
-    "Includes the drive-size overflow fix for large drives"
+    "Online-only OneDrive files count in the selected size only when the download box is on and the source is the running Windows drive",
+    "For pulled or external source drives the download box starts off, with a note",
+    "Transfer progress never shows 100% or 00:00 left before the copy finishes",
+    "A repeated robocopy file line is counted once",
+    "The copy continues when some files fail; retries limited to /R:1 /W:1; failed files listed with the reason",
+    "Run log Backup_Run_Log.txt and full list Files_Not_Copied.csv in the backup folder",
+    "Check for Updates button; checks for updates on every launch"
   ]
 }

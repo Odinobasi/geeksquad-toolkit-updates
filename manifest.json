@@ -1,12 +1,11 @@
 {
-  "version": "2.3.17",
-  "releasedAt": "2026-12-29T15:53:08Z",
-  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.17/GeekSquad-Toolkit-v2.3.17.zip",
-  "sha256": "D6424212D3853B2FC5285931FAB345E943205D08FC638451BBCA327DEF7C08C9",
+  "version": "2.3.18",
+  "releasedAt": "2026-12-31T17:11:37Z",
+  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.18/GeekSquad-Toolkit-v2.3.18.zip",
+  "sha256": "6C6A8A5FDE1F359466F5CAD37D8C2A599CF1ABD3560FB00A348DA92BB736A0E8",
   "changelog": [
-    "Restore Point, Cleanup and Shutdown now also removes ProgramData\\GeekSquad (no space), the Toolkit's own folder, when it is completely empty after cleanup",
-    "If ProgramData\\GeekSquad still contains other files it is kept and logged",
-    "ProgramData\\Geek Squad (with a space), the MRI folder, is never touched",
-    "Includes all improvements from v2.3.16"
+    "Data Backup: OneDrive size estimate, progress display, copy reliability, run log and files-not-copied list",
+    "Data Backup has its own Check for Updates button and checks the Toolkit update feed on launch",
+    "Includes all improvements from v2.3.17"
   ]
 }
