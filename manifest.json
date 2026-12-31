@@ -1,12 +1,12 @@
 {
-  "version": "2.3.21",
-  "releasedAt": "2026-12-31T18:24:28Z",
-  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.21/GeekSquad-Toolkit-v2.3.21.zip",
-  "sha256": "27E0E406B9F6F1865B419065CF1F9AE5C52543370AD68434B1CCECA95FEBB241",
+  "version": "2.3.22",
+  "releasedAt": "2026-12-31T18:42:03Z",
+  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.22/GeekSquad-Toolkit-v2.3.22.zip",
+  "sha256": "F2E501F29033FC101275E39AAB085B7B1B3B2643152DEE35E347606AF3707B73",
   "changelog": [
-    "Data Backup 1.3.4 has a Geek Squad orange title bar on Windows 11",
-    "The Geek Squad logo is the Data Backup window and taskbar icon",
-    "The Data Backup window shows the current version",
-    "Includes all improvements from v2.3.20"
+    "Data Backup 1.3.5 copies every file stored on the drive inside Users, including files in synced folders",
+    "Files with no data on the drive are listed in Files_Not_Copied.csv",
+    "After the copy, permissions on the backup folder are reset so it opens normally",
+    "Includes all improvements from v2.3.21"
   ]
 }
