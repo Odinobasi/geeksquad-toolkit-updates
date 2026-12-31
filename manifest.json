@@ -1,12 +1,12 @@
 {
-  "version": "2.3.22",
-  "releasedAt": "2026-12-31T18:42:03Z",
-  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.22/GeekSquad-Toolkit-v2.3.22.zip",
-  "sha256": "F2E501F29033FC101275E39AAB085B7B1B3B2643152DEE35E347606AF3707B73",
+  "version": "2.3.23",
+  "releasedAt": "2026-12-31T19:38:26Z",
+  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.23/GeekSquad-Toolkit-v2.3.23.zip",
+  "sha256": "27C892A1A47639B06C3EFFEB8B85D8E1B65AA8A1278D97BDAA16C61A17CFC659",
   "changelog": [
-    "Data Backup 1.3.5 copies every file stored on the drive inside Users, including files in synced folders",
-    "Files with no data on the drive are listed in Files_Not_Copied.csv",
-    "After the copy, permissions on the backup folder are reset so it opens normally",
-    "Includes all improvements from v2.3.21"
+    "Old Toolkit update backups are cleaned up after the Toolkit opens; only the backup from right before the latest update is kept",
+    "Leftover temporary folders from past updates are removed",
+    "Android Adware Scanner is updated to 1.0.2 automatically and saves its reports on the signed-in user's Desktop",
+    "Includes all improvements from v2.3.22"
   ]
 }
