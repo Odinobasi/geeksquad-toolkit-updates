@@ -1,12 +1,10 @@
 {
-  "version": "2.3.25",
-  "releasedAt": "2026-12-31T19:53:58Z",
-  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.25/GeekSquad-Toolkit-v2.3.25.zip",
-  "sha256": "58967B138EDDB0E0C65B7E106BCEF2D0D19B647BE226C7D86610F0390E45103B",
+  "version": "2.3.26",
+  "releasedAt": "2026-12-31T19:56:28Z",
+  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.26/GeekSquad-Toolkit-v2.3.26.zip",
+  "sha256": "525048AE2888FDD8EC43FA9948CF0FDA749087B41E6C0DFE0A80FFDC3DE2F82D",
   "changelog": [
-    "One-Click Check & Tune-Up checks Windows system files and the disk file system",
-    "When errors are found, a pop-up lists the recommended repairs: Yes, run repairs or Not right now",
-    "If Check Disk needs a restart, it is scheduled for the next restart",
-    "Includes all improvements from v2.3.24"
+    "The Data Backup in the Toolkit is updated to 1.3.6",
+    "Includes all improvements from v2.3.25"
   ]
 }
