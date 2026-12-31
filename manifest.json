@@ -1,13 +1,12 @@
 {
-  "version": "2.3.24",
-  "releasedAt": "2026-12-31T19:44:27Z",
-  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.24/GeekSquad-Toolkit-v2.3.24.zip",
-  "sha256": "42AA53707A37767BB6279D6AB1038251101F8DCE964333306742C116F526E361",
+  "version": "2.3.25",
+  "releasedAt": "2026-12-31T19:53:58Z",
+  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.25/GeekSquad-Toolkit-v2.3.25.zip",
+  "sha256": "58967B138EDDB0E0C65B7E106BCEF2D0D19B647BE226C7D86610F0390E45103B",
   "changelog": [
-    "One-Click Check & Tune-Up asks before continuing if the restore point cannot be created (default: stop)",
-    "One-Click no longer runs the DISM/SFC repair or drive optimization (TRIM/defrag) unless chosen as an option",
-    "Stop tool asks One-Click to stop after the current step; closing the Toolkit during a DISM/SFC repair warns first (Wait is the default)",
-    "Registry keys are backed up before One-Click changes them; slow non-critical steps have time limits, DISM/SFC repairs are never timed out",
-    "Includes all improvements from v2.3.23"
+    "One-Click Check & Tune-Up checks Windows system files and the disk file system",
+    "When errors are found, a pop-up lists the recommended repairs: Yes, run repairs or Not right now",
+    "If Check Disk needs a restart, it is scheduled for the next restart",
+    "Includes all improvements from v2.3.24"
   ]
 }
