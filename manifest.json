@@ -1,12 +1,13 @@
 {
-  "version": "2.3.23",
-  "releasedAt": "2026-12-31T19:38:26Z",
-  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.23/GeekSquad-Toolkit-v2.3.23.zip",
-  "sha256": "27C892A1A47639B06C3EFFEB8B85D8E1B65AA8A1278D97BDAA16C61A17CFC659",
+  "version": "2.3.24",
+  "releasedAt": "2026-12-31T19:44:27Z",
+  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.24/GeekSquad-Toolkit-v2.3.24.zip",
+  "sha256": "42AA53707A37767BB6279D6AB1038251101F8DCE964333306742C116F526E361",
   "changelog": [
-    "Old Toolkit update backups are cleaned up after the Toolkit opens; only the backup from right before the latest update is kept",
-    "Leftover temporary folders from past updates are removed",
-    "Android Adware Scanner is updated to 1.0.2 automatically and saves its reports on the signed-in user's Desktop",
-    "Includes all improvements from v2.3.22"
+    "One-Click Check & Tune-Up asks before continuing if the restore point cannot be created (default: stop)",
+    "One-Click no longer runs the DISM/SFC repair or drive optimization (TRIM/defrag) unless chosen as an option",
+    "Stop tool asks One-Click to stop after the current step; closing the Toolkit during a DISM/SFC repair warns first (Wait is the default)",
+    "Registry keys are backed up before One-Click changes them; slow non-critical steps have time limits, DISM/SFC repairs are never timed out",
+    "Includes all improvements from v2.3.23"
   ]
 }
