@@ -1,12 +1,13 @@
 {
-  "version": "1.3.5",
-  "releasedAt": "2026-12-31T18:42:03Z",
-  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/data-backup-v1.3.5/GeekSquad-Data-Backup-v1.3.5.zip",
-  "sha256": "A396364D171F0C28A57541006A6243DA35B96F68F69BC462C9AADE40D434A5BD",
+  "version": "1.3.6",
+  "releasedAt": "2026-12-31T19:52:14Z",
+  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/data-backup-v1.3.6/GeekSquad-Data-Backup-v1.3.6.zip",
+  "sha256": "263D724324370A5CA15F36666164AFF581AC44C5ABB53607438550B6AEBE310C",
+  "size": 107598,
   "changelog": [
-    "Every file stored on the drive inside Users is copied, including files in synced folders",
-    "Files with no data on the drive are listed in Files_Not_Copied.csv",
-    "After the copy, permissions on the backup folder are reset so it opens normally",
-    "Includes all improvements from v1.3.4"
+    "After the program opens, older update backups and leftover update files are removed",
+    "Only the backup taken right before the latest update is kept",
+    "Live progress shows the download, extraction, installation and cleanup",
+    "Includes all improvements from v1.3.5"
   ]
 }
