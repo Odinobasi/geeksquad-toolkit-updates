@@ -1,13 +1,12 @@
 {
-  "version": "1.3.6",
-  "releasedAt": "2026-12-31T19:52:14Z",
-  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/data-backup-v1.3.6/GeekSquad-Data-Backup-v1.3.6.zip",
-  "sha256": "263D724324370A5CA15F36666164AFF581AC44C5ABB53607438550B6AEBE310C",
-  "size": 107598,
+  "version": "1.3.7",
+  "releasedAt": "2026-12-31T20:27:35Z",
+  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/data-backup-v1.3.7/GeekSquad-Data-Backup-v1.3.7.zip",
+  "sha256": "42C31B39ABD1CB385E856897E4D789EA43FFF53DF5B4B359B0A9E01EDF518468",
+  "size": 112667,
   "changelog": [
-    "After the program opens, older update backups and leftover update files are removed",
-    "Only the backup taken right before the latest update is kept",
-    "Live progress shows the download, extraction, installation and cleanup",
-    "Includes all improvements from v1.3.5"
+    "Messages use Geek Squad themed dialogs with the Geek Squad logo",
+    "Folder pickers show the Geek Squad logo and an orange title bar on Windows 11",
+    "Includes all improvements from v1.3.6"
   ]
 }
