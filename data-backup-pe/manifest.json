@@ -1,9 +1,11 @@
 {
-  "version": "1.0.0",
-  "releasedAt": "2026-12-31T17:46:00Z",
-  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/data-backup-pe-v1.0.0/GeekSquad-Data-Backup-PE-v1.0.0.zip",
-  "sha256": "1FFE054D6AEC6B02AE491CD3E266D1B78E3C412CA812161E634FA3FB8E3F91A4",
+  "version": "1.0.1",
+  "releasedAt": "2026-12-31T18:24:28Z",
+  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/data-backup-pe-v1.0.1/GeekSquad-Data-Backup-PE-v1.0.1.zip",
+  "sha256": "36BE9ED5008276260827C4264CB764578BAA5665267C850BF2F55FD155827289",
   "changelog": [
-    "First release of the self-contained Data Backup PE edition for the MRI PE, other Windows PE builds and normal Windows"
+    "The Geek Squad logo is the window and taskbar icon",
+    "On normal Windows 11, the title bar is Geek Squad orange",
+    "Includes all features from v1.0.0"
   ]
 }

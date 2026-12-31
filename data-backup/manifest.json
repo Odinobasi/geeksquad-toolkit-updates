@@ -1,13 +1,12 @@
 {
-  "version": "1.3.3",
-  "releasedAt": "2026-12-31T17:46:40Z",
-  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/data-backup-v1.3.3/GeekSquad-Data-Backup-v1.3.3.zip",
-  "sha256": "1F3B3CB7AD956863C178B712144AF9C7D16F56DB83CEF0A16B4FE7AA0D23233A",
+  "version": "1.3.4",
+  "releasedAt": "2026-12-31T18:24:28Z",
+  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/data-backup-v1.3.4/GeekSquad-Data-Backup-v1.3.4.zip",
+  "sha256": "E3C021FCCD1187448111CA9580DC59C9AC0C2C27D42BC69883C64DEAC767D458",
   "changelog": [
-    "Data Backup copies only files stored locally on the computer or hard drive",
-    "Users and ProgramData include all local files in every subfolder; the existing temporary/cache option is unchanged",
-    "Files whose contents are not stored on the drive are silently ignored and never downloaded",
-    "The previous download option and its related counters and report entries have been removed",
-    "Includes all improvements from v1.3.2"
+    "The title bar is Geek Squad orange with dark text and an orange border on Windows 11",
+    "The Geek Squad logo is the window and taskbar icon",
+    "The window shows the current version",
+    "Includes all improvements from v1.3.3"
   ]
 }
