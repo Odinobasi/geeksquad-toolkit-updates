@@ -1,14 +1,13 @@
 {
-  "version": "2.3.31",
-  "releasedAt": "2027-01-01T18:47:31Z",
-  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.31/GeekSquad-Toolkit-v2.3.31.zip",
-  "sha256": "380D9CF72CF480678B12094971DE0EA0292312E7AB8029446774D58029C05D90",
+  "version": "2.3.32",
+  "releasedAt": "2027-01-01T18:49:45Z",
+  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.32/GeekSquad-Toolkit-v2.3.32.zip",
+  "sha256": "E6209EFC60EFCF669AEC7810E3FA0F5CFF6835BE3EF843CCB5C6D0BCCD96A4E9",
   "changelog": [
-    "Analyze Report never hangs: it uses the newest report automatically instead of stopping to ask a question",
-    "Checks the saved access token and every upload step before waiting, and says which step failed",
-    "Waiting for the online analysis shows an animated bar and elapsed time, with a 10-minute limit and a Cancel button",
-    "If the online analysis is unavailable, a technical analysis PDF is built on this PC and saved to the Desktop",
-    "Each Analyze Report step is logged to AnalyzeReport.log",
-    "Includes all improvements from v2.3.30"
+    "Startup Diagnostic: after sign-in a progress window shows the collection and analysis",
+    "The startup report is saved as a PDF on the signed-in user's Desktop and opened when done",
+    "Every step is logged to Diagnostic_Log.txt, and a partial report is built if a step fails",
+    "If an earlier run did not finish, the Startup Diagnostic offers Finish Startup Diagnostic now",
+    "Includes all improvements from v2.3.31"
   ]
 }
