@@ -2,7 +2,7 @@
   "version": "2.3.32",
   "releasedAt": "2027-01-01T18:49:45Z",
   "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.32/GeekSquad-Toolkit-v2.3.32.zip",
-  "sha256": "E6209EFC60EFCF669AEC7810E3FA0F5CFF6835BE3EF843CCB5C6D0BCCD96A4E9",
+  "sha256": "E6209EFC60EFC669AEC7810E3FA0F5CFF6835BE3EF843C8CB5C6D0BCCD96A4E9",
   "changelog": [
     "Startup Diagnostic: after sign-in a progress window shows the collection and analysis",
     "The startup report is saved as a PDF on the signed-in user's Desktop and opened when done",
