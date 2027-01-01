@@ -1,13 +1,12 @@
 {
-  "version": "2.3.33",
-  "releasedAt": "2027-01-01T19:03:32Z",
-  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.33/GeekSquad-Toolkit-v2.3.33.zip",
-  "sha256": "038409B5C73FB529D5C702DF0664BF11BB8F36A2979C08947C99201B648A79CD",
+  "version": "2.3.34",
+  "releasedAt": "2027-01-01T19:10:20Z",
+  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.34/GeekSquad-Toolkit-v2.3.34.zip",
+  "sha256": "5EEB6F1D1EC80C5C54E2E1FA6D97BB9175E5CAE1EDC8433D591411878EB5D6B3",
   "changelog": [
-    "Restore Point, Cleanup and Shutdown also deletes the Toolkit's reports and work folders from Public Documents",
-    "Handoff cleanup removes additional leftover Toolkit files and Startup Diagnostic tasks; MRI folders and Desktop reports are kept",
-    "One-Click Check & Tune-Up was removed. Undo Last Tune-Up remains available; the Toolkit now has 64 tools",
-    "Update errors show a short friendly message, with full details saved to the Toolkit log",
-    "Includes all improvements from v2.3.32"
+    "Undo Last Tune-Up and its standalone launcher were removed. Existing Toolkit copies delete the retired files at startup",
+    "The Toolkit now has 63 tools; Quick Start contains Check for Toolkit Updates",
+    "Handoff cleanup still removes old tune-up reports and leftover undo data",
+    "Includes all improvements from v2.3.33"
   ]
 }
