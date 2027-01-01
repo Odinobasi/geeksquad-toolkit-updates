@@ -1,11 +1,11 @@
 {
-  "version": "2.3.35",
-  "releasedAt": "2027-01-01T19:14:51Z",
-  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.35/GeekSquad-Toolkit-v2.3.35.zip",
-  "sha256": "C22B88D2B6E86C80B55B0E872A029560DC48B2D8563FF1105593B4E86AF72455",
+  "version": "2.3.36",
+  "releasedAt": "2027-01-01T19:36:30Z",
+  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.36/GeekSquad-Toolkit-v2.3.36.zip",
+  "sha256": "9945643F8D87691242D112B49459B49925323408883CE37E8A7D7671CBF381CA",
   "changelog": [
-    "Analyze Report and Auto-Analyze were removed. Upload reports manually if needed; Client Report and other report generators remain",
-    "Handoff cleanup overwrites and deletes the saved report queue access token and removes ProgramData\\GeekSquad\\config",
-    "The Toolkit now has 62 tools. Includes all improvements from v2.3.34"
+    "Restore Point, Cleanup and Shutdown restores standard hidden and system attributes on a fixed list of Windows items and restores File Explorer visibility settings",
+    "New Restore Hidden Windows Items tool under Windows Repair runs the same safe restoration on demand",
+    "The Toolkit now has 63 tools. Includes all improvements from v2.3.35"
   ]
 }
