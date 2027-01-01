@@ -1,12 +1,14 @@
 {
-  "version": "2.3.30",
-  "releasedAt": "2027-01-01T16:47:58Z",
-  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.30/GeekSquad-Toolkit-v2.3.30.zip",
-  "sha256": "FDB33B8AE7F555FB3584BB56BC8DC33973195D51624E2EB371CB0F986694FE9C",
+  "version": "2.3.31",
+  "releasedAt": "2027-01-01T18:47:31Z",
+  "zipUrl": "https://github.com/Odinobasi/geeksquad-toolkit-updates/releases/download/v2.3.31/GeekSquad-Toolkit-v2.3.31.zip",
+  "sha256": "380D9CF72CF480678B12094971DE0EA0292312E7AB8029446774D58029C05D90",
   "changelog": [
-    "One-time automatic sign-in after a restart for tools that restart and continue",
-    "Asks for the account password (a PIN cannot be entered automatically by Windows) and verifies it first",
-    "The password is kept only in the Windows protected sign-in store for one sign-in, then removed",
-    "Includes all improvements from v2.3.29"
+    "Analyze Report never hangs: it uses the newest report automatically instead of stopping to ask a question",
+    "Checks the saved access token and every upload step before waiting, and says which step failed",
+    "Waiting for the online analysis shows an animated bar and elapsed time, with a 10-minute limit and a Cancel button",
+    "If the online analysis is unavailable, a technical analysis PDF is built on this PC and saved to the Desktop",
+    "Each Analyze Report step is logged to AnalyzeReport.log",
+    "Includes all improvements from v2.3.30"
   ]
 }
